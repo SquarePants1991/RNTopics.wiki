@@ -248,4 +248,7 @@ In file included from /Users/ocean/Documents/Projects/Demos/RNPodTest/RNPodTest/
 ```
 继续Build，终于成功了。。。当然别忘了把这2个改动同步到你的rn源代码中。
 
+## 追加
+因为我一直在同一个分支修改代码，如果遇到修改代码，push后pod update代码还是老代码的情况。可以尝试清除项目里的Pods目录和`~/Library/Caches/CocoaPods/Pods/Release/`下相应的文件再`pod install`。
+
 # 这些是目前我所遇到的RN Cocoapods集成问题，如果后面还有遇到其他问题，会继续记录。
